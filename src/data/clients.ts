@@ -162,6 +162,31 @@ export const CLIENTS: Client[] = [
         }
     },
     {
+        id: 'rainclash',
+        name: 'RainClash',
+        core: 'mihomo',
+        platforms: ['android', 'windows', 'macos', 'linux'],
+        description:
+            'Cross-platform Mihomo client based on FlClash with subscription previews, diagnostics and configurable HWID support.',
+        logo: '/clients/logo/rainclash.svg',
+        badges: {
+            hwid: true
+        },
+        githubRepo: 'Hoxiee/RainClash',
+        downloadLinks: {
+            android: 'https://github.com/Hoxiee/RainClash/releases/latest',
+            windows: 'https://github.com/Hoxiee/RainClash/releases/latest',
+            macos: 'https://github.com/Hoxiee/RainClash/releases/latest',
+            linux: 'https://github.com/Hoxiee/RainClash/releases/latest'
+        },
+        links: {
+            github: 'https://github.com/Hoxiee/RainClash',
+            website: 'https://rainclash.app',
+            docs: 'https://github.com/Hoxiee/RainClash/tree/dev/docs/en/providers',
+            telegram: 'https://t.me/RainClashApp'
+        }
+    },
+    {
         id: 'onexray',
         name: 'OneXray',
         core: 'xray',
